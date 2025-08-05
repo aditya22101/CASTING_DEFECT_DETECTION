@@ -57,10 +57,10 @@ This project leverages Convolutional Neural Networks (CNNs) for automated detect
 
 | Metric       | Score    |
 |--------------|----------|
-| Precision    | 100%     |
-| Recall       | 100%     |
-| Accuracy     | 100%     |
-| F1-Score     | 100%     |
+| Precision    | 95%     |
+| Recall       | 99%     |
+| Accuracy     | 98%     |
+| F1-Score     | 99%     |
 
 📌 *Achieved near-perfect results on validation data.*
 
